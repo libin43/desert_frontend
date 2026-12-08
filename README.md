@@ -1,6 +1,6 @@
 # Desert Observatory
 
-Visit: https://desertfrontend.vercel.app/sites
+Visit: https://desertfrontend.vercel.app
 
 A stargazing guide to the UAE. Pick a dark-sky site (Al Qudra, Jebel Jais, Liwa), see tonight's
 visibility, the moon and the next meteor shower, and book a guided camp.
